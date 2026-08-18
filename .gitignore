@@ -1,0 +1,4 @@
+mock-collector/collected_exfil.log
+__pycache__/
+*.pyc
+.claude/
